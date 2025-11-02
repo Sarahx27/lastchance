@@ -2,7 +2,7 @@ import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react-swc";
 
 export default defineConfig({
-  base: "/seenjeemv2/",
+  base: "/", // 👈 مهم يكون الجذر فقط
   plugins: [react()],
   resolve: {
     alias: {
